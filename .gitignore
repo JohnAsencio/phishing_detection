@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.pkl
+*.model
+.DS_Store
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+
+# Extension
+extension/icons/*.png
+!extension/icons/README.md
+
+# AWS Keys - NEVER COMMIT THESE!
+*.pem
+*.ppk
+*.key
+
+# Extension backup files
+extension/*.bak
+extension/*.backup
+
+# Package files
+*.zip
+phishing-detection-extension-*.zip
+
+# Guide and setup files
+AUTO_DEPLOY_SETUP.md
+CHROME_STORE_GUIDE.md
+DEPLOY_NOW.md
+GIT_SETUP.md
+TROUBLESHOOT_AWS.md
+PROJECT_STRUCTURE.md
+PRIVACY_POLICY.html
